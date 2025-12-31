@@ -1,0 +1,19 @@
+# Telegram Bot
+python-telegram-bot==20.7
+
+# AI APIs
+google-generativeai==0.3.2
+anthropic==0.18.1
+openai==1.12.0
+
+
+aiosqlite==0.19.0
+
+
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+
+pytest==7.4.3
+black==23.12.1
+flake8==7.0.0
